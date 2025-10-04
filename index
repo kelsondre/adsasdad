@@ -1,0 +1,5 @@
+local args = {
+	game:GetService("Players").LocalPlayer.Character,
+	"Killstreak"
+}
+game:GetService("ReplicatedStorage"):WaitForChild("givekill"):FireServer(unpack(args))
